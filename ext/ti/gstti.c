@@ -1,5 +1,5 @@
 /*
- * Copyright (c) [2022] Texas Instruments Incorporated
+ * Copyright (c) [2022-2026] Texas Instruments Incorporated
  * 
  * All rights reserved not granted herein.
  * 
@@ -64,6 +64,11 @@
 #endif
 
 #include <gst/gst.h>
+
+#undef PACKAGE
+#define PACKAGE "GstTI"
+#undef GST_PACKAGE_NAME
+#define GST_PACKAGE_NAME "GstTI source release"
 
 #if !defined(SOC_AM62D) && !defined(SOC_AM62A)
 #include "gstticolorconvert.h"
